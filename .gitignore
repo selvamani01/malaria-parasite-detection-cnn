@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Dataset (too large)
+dataset/
+dataset_split/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
